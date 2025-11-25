@@ -38,3 +38,11 @@ export const userSigninSchema = z.object({
       message: "Password must not contain sequential characters like 1234 or abcd",
     }),
 })
+
+export const emailStructureValidation = z.object({
+    email: z.string().min(5).max(150)
+})
+
+export const usernameStructureValidation = z.object({
+    username: z.string().min(5).max(80)
+})

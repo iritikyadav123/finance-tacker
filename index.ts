@@ -2,7 +2,6 @@ import express from 'express'
 import { router } from './route';
 const server_port = process.env.SERVER_PORT
 
-
 const app = express();
 app.use(express.json());
 
